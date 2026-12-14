@@ -1,0 +1,8 @@
+%YAML:1.0
+---
+# Grip window per object [target, max] in RAW FSR counts on the stronger jaw.
+# Tuned Nov 22 from Pi grip logs (successful peaks ~15-27). Keep in sync with
+# mks_servo/config/grip_profiles.json. egg=Pill bottle, cup=Squeeze bottle, block=Pills.
+egg: [ 25, 150 ]
+cup: [ 20, 120 ]
+block: [ 14, 100 ]
